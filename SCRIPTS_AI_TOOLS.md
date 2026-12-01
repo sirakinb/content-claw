@@ -1925,7 +1925,7 @@ the sub-agents,
 the inbox triage,
 the stuff you run a **thousand** times?
 
-It might be the **smartest**
-cheap model you can **own**.
+It might be the best **American** model
+you can actually **own**.
 
 **CTA:** "Follow for AI launches with the receipts. Comment ERGO if you want me to test it against Claude on a real build."
