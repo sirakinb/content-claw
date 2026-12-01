@@ -1835,97 +1835,101 @@ gave it **training**.
 
 ---
 
-## SCRIPT: "Amazon Gave Away a 1.1 Trillion Parameter Model" (Amazon Ergo)
-**Structure:** Claim vs Receipt | **Hook:** This Changed Everything + Cost (Sabrina Patterns 8 and 10) | **Length:** 55-65 sec
+## SCRIPT: "Amazon Stopped Renting AI" (Amazon Ergo, implications)
+**Structure:** Then vs Now | **Hook:** Story / Authority (Sabrina Patterns 4 and 9) | **Length:** 55-65 sec
 **Status:** NOT YET FILMED
 
 **HOOK OPTIONS (first 2 seconds):**
-1. (Recommended, Shock + free) "Amazon just released a **1.1 trillion** parameter AI model. And you can **download** it."
-2. (Cost contrast, Pattern 10) "Amazon's new AI costs **$3** per million output tokens. Claude Opus costs **$20**."
-3. (Authority, Pattern 9) "Jeff Bezos says people are **sleeping** on Amazon's AI. Today he made his case."
+1. (Recommended, Tension) "Amazon just became **Anthropic's competitor**. It's also one of its **biggest backers**."
+2. (Then vs Now) "For two years, the best open AI models came from **China**. Amazon just sent America's **answer**."
+3. (Ownership) "Amazon now owns the **chip**, the **cloud**, and the **model**."
 
 **HOOK:**
-- AUDIO: "Amazon just released a **1.1 trillion** parameter AI model. And you can **download** it."
-- TEXT ON SCREEN: "$3 vs $20. is it actually good?"
-- COVER TITLE: "Amazon Joined the AI War"
-- VISUAL: Hold your phone up showing a download bar, then turn it toward the camera on "download."
+- AUDIO: "Amazon just became **Anthropic's competitor**. It's also one of its **biggest backers**."
+- TEXT ON SCREEN: "Amazon's own AI. Free to download."
+- COVER TITLE: "Amazon Stopped Renting AI"
+- VISUAL: Point left on "competitor," point right on "backers," then bring both hands together and shrug.
 
 **CAPTION:**
-Every AI launch says "beats the frontier." I went through Amazon's own charts to see where Ergo really wins and where it doesn't, because the answer changes which jobs you'd hand it. Spoiler: it's not the jobs you'd guess.
+The headline is a new model. The story is that the company hosting half the AI industry just decided to own the whole stack, and then let anyone download the result. If you run a business on AI, the last part of this changes who controls your tools.
 
-#amazon #aws #ergo #openweights #ai #claudecode #aitools #buildwithai
+#amazon #aws #ergo #openweights #anthropic #ai #aitools #smallbusiness
 
 **SCRIPT:**
 
-Amazon just released
-a **1.1 trillion** parameter AI model.
+Amazon just became
+**Anthropic's competitor**.
 
-And you can **download** it.
+It's also one of
+its **biggest backers**.
 
-It's called **Ergo**.
-Open weights,
-free license,
-you can build it into
-**commercial** products.
+**Then.**
 
-So I checked Amazon's own **charts**
-against its **claims**.
+For two years,
+Amazon's AI strategy
+was mostly **renting**.
 
-**Claim:**
-it competes with Claude **Opus**.
+Claude on its cloud.
+Nvidia chips in its **data centers**.
 
-**Receipt:**
-on one public coding test,
-Amazon's runs show Ergo at **74**,
-Opus 5.5 at **71**.
+And the best open models
+you could download
+mostly came from **China**.
+Kimi. DeepSeek. **GLM**.
 
-But on Amazon's **own**
-real-world engineering tasks,
-Opus scores **85**.
-Ergo scores **65**.
+**Now.**
 
-And on the **longest** jobs?
-Opus **60**.
-Ergo **20**.
+Amazon released **Ergo**.
 
-**Claim:**
-best open model.
+Its **own** model.
+Running on its **own** chip.
+On its **own** cloud.
 
-**Receipt:**
-best **American** open model,
-on all seven coding tests
-Amazon reports.
+Jeff Bezos says people are
+**sleeping** on Amazon's silicon.
 
-But China's **Kimi K3.1 Pro**
-still beats it
-on several of **them**.
+This is him saying it
+with a **product**.
 
-**Claim:**
-fast and **cheap**.
+And Ergo sits on the same shelf
+as **Claude**,
+at a fraction of the **price**.
+A dollar in,
+**three** out.
 
-**Receipt:**
-this one **holds**.
+That's an awkward conversation
+for a company
+that **invested** in Anthropic.
 
-One dollar in,
-**three** dollars out
-per million tokens.
-Opus 5.5 is four and **twenty**.
+It's also the best
+**American** open model
+for coding,
+by Amazon's own **tests**.
+So the open model race
+with China
+just got a real **U.S.** player.
 
-Over **400** tokens a second
-on Amazon's cloud.
+The part that hits **you**
+is "open weights."
 
-And it already works
-inside Claude Code and **Codex**.
+You can **download** it.
+Run it on **your** hardware.
+Train it on **your** documents.
 
-So it won't replace Opus
-on your **hardest** builds.
+A law firm,
+a clinic,
+an accounting office
+can keep client data
+**in the building**.
 
-But for the **high volume** work,
-the sub-agents,
-the inbox triage,
-the stuff you run a **thousand** times?
+No one can raise your **price**.
+No one can **rate limit** you.
 
-It might be the best **American** model
-you can actually **own**.
+For most businesses,
+AI has been something
+you **rent**.
 
-**CTA:** "Follow for AI launches with the receipts. Comment ERGO if you want me to test it against Claude on a real build."
+Amazon just made it
+something you can **own**.
+
+**CTA:** "Follow for what AI news actually means for your business. Comment OWN if you want me to break down running a model on your own hardware."
