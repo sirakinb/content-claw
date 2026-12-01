@@ -654,3 +654,87 @@ and make it **work**.
 That's why OpenAI will pay you...
 
 **CTA:** "Comment WORKS and I'll send you the link to apply. Follow if you want to build an AI business that helps real local companies."
+
+---
+
+## SCRIPT: "The Stock Market Stops Sleeping Sunday" (23/5 trading)
+**Structure:** Contrarian Take | **Hook:** Contrarian / Warning (Sabrina Patterns 2 and 3) | **Length:** 50-60 sec
+**Status:** NOT YET FILMED
+
+**HOOK OPTIONS (first 2 seconds):**
+1. (Recommended, Contrarian) "Starting Sunday, the stock market closes for **one hour** a day. That's not the win you think it is."
+2. (Hard number) "**9 PM Sunday.** That's when the stock market stops sleeping."
+3. (Callout, Pattern 7) "If you trade stocks after work, **Sunday night** changes your whole week."
+
+**HOOK:**
+- AUDIO: "Starting Sunday, the stock market closes for **one hour** a day. That's not the win you think it is."
+- TEXT ON SCREEN: "23 hours a day. starts Dec 6, 9pm ET."
+- COVER TITLE: "The Market Never Sleeps"
+- VISUAL: Hold up one finger on "one hour," then slowly shake your head on "not the win."
+
+**CAPTION:**
+Everyone's celebrating more hours to trade. As a futures trader, I've lived with a market that barely closes, and the extra hours taught me more about discipline than about opportunity. Here's what's actually changing Sunday. Not financial advice.
+
+#stockmarket #trading #daytrading #nasdaq #investing #futurestrading #stocks #tradingtips
+
+**SCRIPT:**
+
+Starting Sunday,
+the stock market closes
+for **one hour** a day.
+
+That's not the **win**
+you think it is.
+
+Here's what's **changing**.
+
+Sunday, December 6th,
+at **9 PM** Eastern,
+Nasdaq and NYSE Arca
+open an **overnight** session.
+
+So stocks trade
+from 9 at night
+all the way through
+the next **afternoon**.
+
+The only break
+is **8 to 9 PM**.
+
+That's **23 hours**,
+five days a **week**.
+
+Everyone's calling that **freedom**.
+
+Trade **after** work.
+React to **earnings** at midnight.
+
+I trade **futures**.
+Futures have run
+nearly **around the clock**
+for **years**.
+
+And the extra hours
+never made me more **profitable**.
+
+What made me profitable
+was trading **less**.
+
+Overnight, fewer people **trade**.
+Prices can **jump**
+and the gap between
+**buy and sell** can widen.
+
+And a trade
+at 10 PM Monday
+counts as **Tuesday's** trade.
+
+So if you're going to touch it,
+check if your **broker** even supports it,
+and set your **rules** first.
+
+The market just got **longer**.
+
+Your **edge** didn't.
+
+**CTA:** "Not financial advice. Follow for trading and AI from someone who actually trades. Comment OVERNIGHT if you'll be trading the new session."
