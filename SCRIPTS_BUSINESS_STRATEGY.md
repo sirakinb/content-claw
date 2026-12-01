@@ -718,7 +718,8 @@ And the extra hours
 never made me more **profitable**.
 
 What made me profitable
-was trading **less**.
+was **consistent risk**
+on every single **trade**.
 
 Overnight, fewer people **trade**.
 Prices can **jump**
