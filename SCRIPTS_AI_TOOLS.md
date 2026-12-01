@@ -1832,3 +1832,100 @@ This update
 gave it **training**.
 
 **CTA:** "Follow if you build with Claude. Comment MCP and I'll show you which servers I'd connect first."
+
+---
+
+## SCRIPT: "Amazon Gave Away a 1.1 Trillion Parameter Model" (Amazon Ergo)
+**Structure:** Claim vs Receipt | **Hook:** This Changed Everything + Cost (Sabrina Patterns 8 and 10) | **Length:** 55-65 sec
+**Status:** NOT YET FILMED
+
+**HOOK OPTIONS (first 2 seconds):**
+1. (Recommended, Shock + free) "Amazon just released a **1.1 trillion** parameter AI model. And you can **download** it."
+2. (Cost contrast, Pattern 10) "Amazon's new AI costs **$3** per million output tokens. Claude Opus costs **$20**."
+3. (Authority, Pattern 9) "Jeff Bezos says people are **sleeping** on Amazon's AI. Today he made his case."
+
+**HOOK:**
+- AUDIO: "Amazon just released a **1.1 trillion** parameter AI model. And you can **download** it."
+- TEXT ON SCREEN: "$3 vs $20. is it actually good?"
+- COVER TITLE: "Amazon Joined the AI War"
+- VISUAL: Hold your phone up showing a download bar, then turn it toward the camera on "download."
+
+**CAPTION:**
+Every AI launch says "beats the frontier." I went through Amazon's own charts to see where Ergo really wins and where it doesn't, because the answer changes which jobs you'd hand it. Spoiler: it's not the jobs you'd guess.
+
+#amazon #aws #ergo #openweights #ai #claudecode #aitools #buildwithai
+
+**SCRIPT:**
+
+Amazon just released
+a **1.1 trillion** parameter AI model.
+
+And you can **download** it.
+
+It's called **Ergo**.
+Open weights,
+free license,
+you can build it into
+**commercial** products.
+
+So I checked Amazon's own **charts**
+against its **claims**.
+
+**Claim:**
+it competes with Claude **Opus**.
+
+**Receipt:**
+on one public coding test,
+Amazon's runs show Ergo at **74**,
+Opus 5.5 at **71**.
+
+But on Amazon's **own**
+real-world engineering tasks,
+Opus scores **85**.
+Ergo scores **65**.
+
+And on the **longest** jobs?
+Opus **60**.
+Ergo **20**.
+
+**Claim:**
+best open model.
+
+**Receipt:**
+best **American** open model,
+on all seven coding tests
+Amazon reports.
+
+But China's **Kimi K3.1 Pro**
+still beats it
+on several of **them**.
+
+**Claim:**
+fast and **cheap**.
+
+**Receipt:**
+this one **holds**.
+
+One dollar in,
+**three** dollars out
+per million tokens.
+Opus 5.5 is four and **twenty**.
+
+Over **400** tokens a second
+on Amazon's cloud.
+
+And it already works
+inside Claude Code and **Codex**.
+
+So it won't replace Opus
+on your **hardest** builds.
+
+But for the **high volume** work,
+the sub-agents,
+the inbox triage,
+the stuff you run a **thousand** times?
+
+It might be the **smartest**
+cheap model you can **own**.
+
+**CTA:** "Follow for AI launches with the receipts. Comment ERGO if you want me to test it against Claude on a real build."
