@@ -1835,23 +1835,23 @@ gave it **training**.
 
 ---
 
-## SCRIPT: "Free to Download. $50K a Month to Run." (Amazon Ergo, v3)
-**Structure:** Timeline Cold Open | **Hook:** Hard Number + Contrast (Sabrina Patterns 1 and 10) | **Length:** 55-65 sec
+## SCRIPT: "Free to Download. $50K a Month to Run." (Amazon Ergo, v4)
+**Structure:** Timeline Cold Open | **Hook:** Hard Number + Contrast (Sabrina Patterns 1 and 10) | **Length:** 65-75 sec
 **Status:** NOT YET FILMED
 
 **HOOK OPTIONS (first 2 seconds):**
 1. (Recommended, Hard number contrast) "Free to download. About **$50,000 a month** to run."
-2. (Paradox) "Amazon gave its AI model away for **free**. That's exactly how it plans to **make money**."
-3. (Curiosity) "AWS has run this play **three times**. Its new AI model is number **four**."
+2. (Strategy reveal) "Jeff Bezos doesn't care which AI model **wins**. That's the whole **plan**."
+3. (License twist) "Amazon's new AI is **free**. Unless you make **$20 million** selling it."
 
 **HOOK:**
 - AUDIO: "Free to download. About **$50,000 a month** to run."
-- TEXT ON SCREEN: "the AWS playbook, round 4"
+- TEXT ON SCREEN: "Amazon doesn't need to win the AI race"
 - COVER TITLE: "Free Isn't Free"
 - VISUAL: Hold up an empty palm on "free," then flip to a stack of imaginary cash on "$50,000."
 
 **CAPTION:**
-Amazon just released a frontier-level model anyone can download. Then I priced out what it takes to actually run it. The gap between those two numbers is one of the oldest business moves in tech, and it's not a bad thing.
+Everyone's thanking Amazon for a free 1.1 trillion parameter model. Then I priced out what it takes to actually run it, and read the license. The real move isn't the model. It's who gets paid no matter which AI wins.
 
 #amazon #aws #ergo #openweights #ai #business #aitools #entrepreneur
 
@@ -1865,16 +1865,14 @@ to run.
 That's Amazon's new AI model,
 **Ergo**.
 
-And it's a play
-AWS has run **before**.
+And the free part
+is the **strategy**.
+
+AWS has run this play **before**.
 
 **Linux** was free.
 AWS rented you the **servers**
 to run it.
-
-**Kubernetes** was free.
-AWS sold you the version
-you don't have to **manage**.
 
 **Postgres** was free.
 AWS sold you the database
@@ -1883,50 +1881,67 @@ you never have to **babysit**.
 Make the hard part **free**.
 Charge for the **easy** part.
 
-Now it's **AI**.
-
 Ergo's weights are **free**.
 But it's **1.1 trillion** parameters.
 
 Running it yourself
-takes a rack of top-end **GPUs**,
-a serving stack,
+takes a rack of top-end **GPUs**
 and a team to keep it **alive**.
 
 I priced the hardware.
-Renting it runs around
-**fifty thousand** a month.
+Around **fifty thousand** a month
+to rent.
 
 Or you call Amazon's **Bedrock**.
 **Three dollars**
-per million output tokens.
-Done.
-
-And on Bedrock,
-Ergo runs on **Trainium**,
-Amazon's **own** chips.
+per million output tokens,
+running on Amazon's **own** chips.
 
 So the money that would go
 to **Nvidia**
 most likely stays with **Amazon**.
 
-Is that a **scam**?
+Now **zoom out**.
+
+OpenAI, Anthropic and Google
+are spending **fortunes**
+to build the smartest model.
+
+Amazon might not care
+who **wins**.
+
+Its cloud already sells **Claude**.
+It just announced a partnership
+with **OpenAI**.
+
+If the models start to feel
+**interchangeable**,
+the money is in **running** all of them.
+
+And one more **twist**.
+
+The license is free,
+until you're a company making
+over **$20 million**
+hosting Ergo as a **service**.
+
+Then you need a deal
+with **Amazon**.
+
+Open enough to **spread**.
+Not open enough
+to fund a **competitor**.
+
+Is that **evil**?
 
 No.
-That's how almost every great business
-**works**.
+That's how great businesses **work**.
+And you can still take the weights
+**anywhere**.
 
-And it's still
-the strongest **American** open model,
-by Amazon's own **tests**.
-
-Both things are **true**.
-
-So next time something in AI
+But next time something in AI
 is **free**,
-ask one question.
+ask who gets **paid**
+when you actually **use** it.
 
-What does it cost
-to actually **use** it?
-
-**CTA:** "Follow for the business behind the AI headlines. Comment PLAYBOOK if you want me to break down how I'd decide between hosting and renting."
+**CTA:** "Follow for the business behind the AI headlines. Comment PLAYBOOK and I'll break down how I'd decide between hosting and renting."
