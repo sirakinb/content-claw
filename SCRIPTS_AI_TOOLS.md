@@ -1835,101 +1835,98 @@ gave it **training**.
 
 ---
 
-## SCRIPT: "Amazon Stopped Renting AI" (Amazon Ergo, implications)
-**Structure:** Then vs Now | **Hook:** Story / Authority (Sabrina Patterns 4 and 9) | **Length:** 55-65 sec
+## SCRIPT: "Free to Download. $50K a Month to Run." (Amazon Ergo, v3)
+**Structure:** Timeline Cold Open | **Hook:** Hard Number + Contrast (Sabrina Patterns 1 and 10) | **Length:** 55-65 sec
 **Status:** NOT YET FILMED
 
 **HOOK OPTIONS (first 2 seconds):**
-1. (Recommended, Tension) "Amazon just became **Anthropic's competitor**. It's also one of its **biggest backers**."
-2. (Then vs Now) "For two years, the best open AI models came from **China**. Amazon just sent America's **answer**."
-3. (Ownership) "Amazon now owns the **chip**, the **cloud**, and the **model**."
+1. (Recommended, Hard number contrast) "Free to download. About **$50,000 a month** to run."
+2. (Paradox) "Amazon gave its AI model away for **free**. That's exactly how it plans to **make money**."
+3. (Curiosity) "AWS has run this play **three times**. Its new AI model is number **four**."
 
 **HOOK:**
-- AUDIO: "Amazon just became **Anthropic's competitor**. It's also one of its **biggest backers**."
-- TEXT ON SCREEN: "Amazon's own AI. Free to download."
-- COVER TITLE: "Amazon Stopped Renting AI"
-- VISUAL: Point left on "competitor," point right on "backers," then bring both hands together and shrug.
+- AUDIO: "Free to download. About **$50,000 a month** to run."
+- TEXT ON SCREEN: "the AWS playbook, round 4"
+- COVER TITLE: "Free Isn't Free"
+- VISUAL: Hold up an empty palm on "free," then flip to a stack of imaginary cash on "$50,000."
 
 **CAPTION:**
-The headline is a new model. The story is that the company hosting half the AI industry just decided to own the whole stack, and then let anyone download the result. If you run a business on AI, the last part of this changes who controls your tools.
+Amazon just released a frontier-level model anyone can download. Then I priced out what it takes to actually run it. The gap between those two numbers is one of the oldest business moves in tech, and it's not a bad thing.
 
-#amazon #aws #ergo #openweights #anthropic #ai #aitools #smallbusiness
+#amazon #aws #ergo #openweights #ai #business #aitools #entrepreneur
 
 **SCRIPT:**
 
-Amazon just became
-**Anthropic's competitor**.
+Free to download.
 
-It's also one of
-its **biggest backers**.
+About **$50,000 a month**
+to run.
 
-**Then.**
+That's Amazon's new AI model,
+**Ergo**.
 
-For two years,
-Amazon's AI strategy
-was mostly **renting**.
+And it's a play
+AWS has run **before**.
 
-Claude on its cloud.
-Nvidia chips in its **data centers**.
+**Linux** was free.
+AWS rented you the **servers**
+to run it.
 
-And the best open models
-you could download
-mostly came from **China**.
-Kimi. DeepSeek. **GLM**.
+**Kubernetes** was free.
+AWS sold you the version
+you don't have to **manage**.
 
-**Now.**
+**Postgres** was free.
+AWS sold you the database
+you never have to **babysit**.
 
-Amazon released **Ergo**.
+Make the hard part **free**.
+Charge for the **easy** part.
 
-Its **own** model.
-Running on its **own** chip.
-On its **own** cloud.
+Now it's **AI**.
 
-Jeff Bezos says people are
-**sleeping** on Amazon's silicon.
+Ergo's weights are **free**.
+But it's **1.1 trillion** parameters.
 
-This is him saying it
-with a **product**.
+Running it yourself
+takes a rack of top-end **GPUs**,
+a serving stack,
+and a team to keep it **alive**.
 
-And Ergo sits on the same shelf
-as **Claude**,
-at a fraction of the **price**.
-A dollar in,
-**three** out.
+I priced the hardware.
+Renting it runs around
+**fifty thousand** a month.
 
-That's an awkward conversation
-for a company
-that **invested** in Anthropic.
+Or you call Amazon's **Bedrock**.
+**Three dollars**
+per million output tokens.
+Done.
 
-It's also the best
-**American** open model
-for coding,
+And on Bedrock,
+Ergo runs on **Trainium**,
+Amazon's **own** chips.
+
+So the money that would go
+to **Nvidia**
+most likely stays with **Amazon**.
+
+Is that a **scam**?
+
+No.
+That's how almost every great business
+**works**.
+
+And it's still
+the strongest **American** open model,
 by Amazon's own **tests**.
-So the open model race
-with China
-just got a real **U.S.** player.
 
-The part that hits **you**
-is "open weights."
+Both things are **true**.
 
-You can **download** it.
-Run it on **your** hardware.
-Train it on **your** documents.
+So next time something in AI
+is **free**,
+ask one question.
 
-A law firm,
-a clinic,
-an accounting office
-can keep client data
-**in the building**.
+What does it cost
+to actually **use** it?
 
-No one can raise your **price**.
-No one can **rate limit** you.
-
-For most businesses,
-AI has been something
-you **rent**.
-
-Amazon just made it
-something you can **own**.
-
-**CTA:** "Follow for what AI news actually means for your business. Comment OWN if you want me to break down running a model on your own hardware."
+**CTA:** "Follow for the business behind the AI headlines. Comment PLAYBOOK if you want me to break down how I'd decide between hosting and renting."
