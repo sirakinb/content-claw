@@ -1945,3 +1945,109 @@ ask who gets **paid**
 when you actually **use** it.
 
 **CTA:** "Follow for the business behind the AI headlines. Comment PLAYBOOK and I'll break down how I'd decide between hosting and renting."
+
+---
+
+## SCRIPT: "Did AI Just Break Internet Encryption?" (Post-quantum joint statement)
+**Structure:** Claim vs Receipt | **Hook:** Authority + Curiosity (Sabrina Patterns 9 and 5) | **Length:** 65-75 sec
+**Status:** NOT YET FILMED
+
+**HOOK OPTIONS (first 2 to 3 seconds):**
+1. (Recommended, Authority + curiosity) "Cloudflare's CEO was asked if AI broke internet encryption. He said, '**There are things worse than that.**'"
+2. (Authority, Pattern 9) "Apple, Google, OpenAI **and** Anthropic just signed the **same** warning."
+3. (Urgency, Pattern 3) "The U.S. government just told everyone to change the math that protects the internet. Because of **AI**."
+
+**HOOK:**
+- AUDIO: "Cloudflare's CEO was asked if AI broke internet encryption. He said, '**There are things worse than that.**'"
+- TEXT ON SCREEN: "8 tech giants. 1 warning. change the locks."
+- COVER TITLE: "Change the Locks"
+- VISUAL: Hold up your phone with the lock icon on a website, tap it, then slowly look up at the camera on "things worse than that."
+
+**CAPTION:**
+Nobody publicly cracked anything this week. But the government and eight companies that normally compete on everything just told the whole internet to upgrade its encryption, fast. The reason is new, and it isn't quantum computers.
+
+#cybersecurity #encryption #ai #anthropic #cloudflare #postquantum #tech2026 #infosec
+
+**SCRIPT:**
+
+Cloudflare's CEO was asked
+if AI broke internet **encryption**.
+
+He said,
+"There are things **worse** than that."
+
+So let's go claim by **claim**.
+
+**Claim:**
+AI cracked encryption.
+
+**Receipt:**
+There's **no** public evidence of that.
+
+The U.S. government says
+new AI discoveries are **not**
+an immediate, widespread **threat**.
+
+But it also says
+American AI companies disclosed findings
+that affect some encryption
+**in use today**.
+
+It hasn't said **which**.
+
+**Claim:**
+Anthropic broke the new
+quantum-safe **standards**.
+
+**Receipt:**
+Its internal Claude models
+found a faster **quantum** attack
+on the math behind them.
+
+Reviewers say it would take
+more than **2 to the 1,000th**
+operations.
+
+They call it "**galactic**."
+
+Not practical.
+
+**Claim:**
+It's all **hype**.
+
+**Receipt:**
+Amazon, Anthropic, Apple, Cloudflare,
+Google, Microsoft, OpenAI and Oracle
+signed **one** statement.
+
+Move to post-quantum encryption
+as soon as **possible**.
+
+Competitors don't co-sign **hype**.
+
+The old fear
+was a quantum computer, **someday**.
+
+The new fear
+is AI finding cracks in math
+we thought was **safe**,
+faster than anyone **planned** for.
+
+If you run a business,
+you probably never touch this math.
+
+Your **providers** do.
+
+Ask your hosting, your VPN,
+your payment tools
+one question.
+
+Are you on **post-quantum** yet?
+
+Nobody cracked the internet
+this **week**.
+
+But the people who **built** it
+just told you to change the **locks**.
+
+**CTA:** "Follow for AI news that actually affects your business. Comment LOCKS and I'll send you the exact questions to ask your providers."
