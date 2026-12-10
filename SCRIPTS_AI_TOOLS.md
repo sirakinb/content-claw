@@ -2148,7 +2148,7 @@ This hands you their
 **HOOK OPTIONS (first 2 seconds):**
 1. (Recommended, Money) "Anthropic is giving you **$500 a week** to try its new AI agent."
 2. (This changed everything, Pattern 8) "Claude now has its **own computer**. And it keeps working when you **log off**."
-3. (Story) "My AI agent can now hand me the mouse right before it **pays** for something."
+3. (Twist) "Your AI agent can now hand you the mouse right before it **pays** for something."
 
 **HOOK:**
 - AUDIO: "Anthropic is giving you **$500 a week** to try its new AI agent."
@@ -2171,18 +2171,18 @@ It's called **Claude Duet**,
 and as of today
 there's no **waitlist**.
 
-Here's my **morning** now.
+Here's your **morning** with it.
 
-Duet sends me a **brief**.
+Duet sends you a **brief**.
 What's urgent.
 What happened overnight.
-What I need before my first **meeting**.
+What you need before your first **meeting**.
 
 It runs on its **own**
 computer and browser
 in the cloud,
 so it keeps working
-when I **log off**.
+when you **log off**.
 
 Four upgrades
 make this version **different**.
@@ -2230,4 +2230,4 @@ my own personal **agent**.
 The takeover is the part
 I'd **steal**.
 
-**CTA:** "Follow for AI tools that actually run your day. Comment DUET and I'll show you my morning brief setup."
+**CTA:** "Follow for AI tools that actually run your day. Comment DUET and I'll show you how I'd set up the morning brief."
