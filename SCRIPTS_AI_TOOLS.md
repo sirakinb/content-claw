@@ -2138,3 +2138,96 @@ This hands you their
 **starting point**.
 
 **CTA:** "Follow for the AI tools worth your time. Comment EXPLORE and I'll share the first three I'd remix for a small business."
+
+---
+
+## SCRIPT: "Anthropic Will Give You $500 a Week to Try Its AI Agent" (Claude Duet goes global)
+**Structure:** Yap Framework | **Hook:** Cost / Money (Sabrina Pattern 10) | **Length:** 55-65 sec
+**Status:** NOT YET FILMED
+
+**HOOK OPTIONS (first 2 seconds):**
+1. (Recommended, Money) "Anthropic is giving you **$500 a week** to try its new AI agent."
+2. (This changed everything, Pattern 8) "Claude now has its **own computer**. And it keeps working when you **log off**."
+3. (Story) "My AI agent can now hand me the mouse right before it **pays** for something."
+
+**HOOK:**
+- AUDIO: "Anthropic is giving you **$500 a week** to try its new AI agent."
+- TEXT ON SCREEN: "no waitlist. 150+ countries. credit ends Jan 8."
+- COVER TITLE: "Your AI Assistant Is Live"
+- VISUAL: Open the Duet app on your phone and hold it up to the camera showing the morning brief.
+
+**CAPTION:**
+Personal AI agents went from waitlist to everywhere in about two months. This is the first one I'd actually let near my inbox, and the reason is one feature most people will scroll past. Credit ends January 8.
+
+#claude #claudeduet #anthropic #aiagents #productivity #aitools #claudecode #automation
+
+**SCRIPT:**
+
+Anthropic is giving you
+**$500 a week**
+to try its new AI agent.
+
+It's called **Claude Duet**,
+and as of today
+there's no **waitlist**.
+
+Here's my **morning** now.
+
+Duet sends me a **brief**.
+What's urgent.
+What happened overnight.
+What I need before my first **meeting**.
+
+It runs on its **own**
+computer and browser
+in the cloud,
+so it keeps working
+when I **log off**.
+
+Four upgrades
+make this version **different**.
+
+**The Takeover.**
+You can watch its browser,
+**grab the mouse**
+to sign or pay,
+then hand it **back**.
+
+**Fewer Asks.**
+It checks in about
+a **third** less often
+on email, calendar and docs.
+But it still asks before
+payments and **deletions**.
+
+**Standing Rules.**
+Tell it once,
+"post updates in **this** Slack channel,"
+and it **remembers**.
+
+**The Code Link.**
+It can start **Claude Code** sessions
+and message ones that are already **running**.
+
+**Save this**,
+because the free credit
+ends **January 8th**.
+
+It's live on Pro, Max,
+Ultra and **Team**,
+in more than **150** countries.
+
+Not in the UK, Europe
+or Switzerland **yet**.
+
+And after the credit runs out,
+it shares your normal
+Claude **limits**.
+
+I've been building
+my own personal **agent**.
+
+The takeover is the part
+I'd **steal**.
+
+**CTA:** "Follow for AI tools that actually run your day. Comment DUET and I'll show you my morning brief setup."
