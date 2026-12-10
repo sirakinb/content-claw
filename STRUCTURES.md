@@ -11,8 +11,8 @@ Calm Hook → Visual Proof → Benefit Re-Hook → Retention Statement → Named
 - Named Steps: give steps names, not numbers.
 - Save Bait Interrupt: "save this, you'll need it when..." mid-video.
 
-## 2. Shot-by-Shot (demos, green screen news, anything with visuals)
-Numbered parts, each with ON SCREEN / VISUAL / SAY. The visual carries the story; the voice adds what the screen can't.
+## 2. Shot-by-Shot (ONLY when the user asks for it)
+Numbered parts with ON SCREEN / VISUAL / SAY. Never deliver this by default. Every script is delivered as the standard teleprompter SCRIPT block; put visual ideas in the VISUAL line or notes.
 
 ## 3. Timeline Cold Open (events with drama: IPOs, launches, lawsuits)
 Open on the most dramatic moment, then rewind: "Thursday... Friday... Tuesday." Story beats, not a list. End on what it means for the viewer.

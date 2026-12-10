@@ -2055,7 +2055,7 @@ just told you to change the **locks**.
 ---
 
 ## SCRIPT: "Claude's App Store Has No Downloads" (Claude Explore)
-**Structure:** Shot-by-Shot | **Hook:** This Changed Everything (Sabrina Pattern 8) | **Length:** 55-65 sec
+**Structure:** Then vs Now (App Store vs Explore) | **Hook:** This Changed Everything (Sabrina Pattern 8) | **Length:** 55-65 sec
 **Status:** NOT YET FILMED
 
 **HOOK OPTIONS (first 2 seconds):**
@@ -2074,44 +2074,67 @@ The App Store sells you apps someone else built. This hands you their starting p
 
 #claude #anthropic #claudeai #nocode #aitools #buildwithai #vibecoding #productivity
 
-**PART 1 (0 to 3 sec)**
-- ON SCREEN: "an app store with no downloads"
-- VISUAL: Screen recording scrolling the public Explore page.
-- SAY: "Claude just opened an app store where you don't download apps. You **describe** them."
+**SCRIPT:**
 
-**PART 2**
-- ON SCREEN: "claude.ai/explore"
-- VISUAL: Slow scroll across dashboards, calculators, trackers.
-- SAY: "It's called **Explore**. A page full of things people built by just talking to Claude. Dashboards. Calculators. **Trackers**."
+Claude just opened an app store
+where you don't **download** apps.
 
-**PART 3**
-- ON SCREEN: circle the "Make your own" button
-- VISUAL: Click into an artifact, hover "Make your own."
-- SAY: "Find one you like, hit **Make your own**, and tell Claude what's different. Your version. **No code**."
+You **describe** them.
 
-**PART 4**
-- ON SCREEN: "live data. ask Claude inside it. install it."
-- VISUAL: An artifact running as a desktop app window.
-- SAY: "These can pull **live** data. You can ask Claude questions **inside** them. And you can install them on your Mac or PC like a real **app**."
+It's called **Explore**.
 
-**PART 5**
-- ON SCREEN: "Klaviyo: 7,000+ made this year"
-- VISUAL: Screenshot of the Klaviyo quote from Anthropic's post.
-- SAY: "At work it gets bigger. Klaviyo's teams made more than **7,000** of these this year. Now one team can find another team's tool instead of **rebuilding** it."
+A page full of things people built
+just by **talking** to Claude.
+Dashboards.
+Calculators.
+**Trackers**.
 
-**PART 6**
-- ON SCREEN: "Claude Code started as a shared demo"
-- VISUAL: Face cam, lean in.
-- SAY: "Anthropic says **Claude Code** started as a quick demo an engineer shared to get feedback. That's the bet. The next big tool starts as somebody's **shared** artifact."
+Find one you like,
+hit **Make your own**,
+and tell Claude what's **different**.
 
-**PART 7**
-- ON SCREEN: "check access before you connect accounts"
-- VISUAL: Screenshot of the warning line from the post.
-- SAY: "One warning. Anthropic says it hasn't verified everything these artifacts do. Check what one can **access** before you connect your accounts."
+Your version.
+**No code**.
 
-**PART 8 (close, face cam)**
-- ON SCREEN: "beta. public page open now."
-- VISUAL: Face to camera.
-- SAY: "The App Store sells you apps someone else built. This hands you their **starting point**. It's in beta, and anyone can browse the public page today."
+These can pull **live** data.
+You can ask Claude questions
+**inside** them.
+And you can install them
+on your Mac or PC
+like a real **app**.
+
+At work it gets **bigger**.
+
+Klaviyo's teams made
+more than **7,000** of these
+this year.
+
+Now one team can find
+another team's tool
+instead of **rebuilding** it.
+
+And Anthropic says
+**Claude Code** itself
+started as a quick demo
+an engineer **shared**.
+
+That's the bet.
+
+The next big tool
+starts as somebody's
+**shared** artifact.
+
+One **warning**.
+
+Anthropic says it hasn't verified
+everything these **do**.
+Check what one can **access**
+before you connect your **accounts**.
+
+The App Store sells you apps
+someone **else** built.
+
+This hands you their
+**starting point**.
 
 **CTA:** "Follow for the AI tools worth your time. Comment EXPLORE and I'll share the first three I'd remix for a small business."
