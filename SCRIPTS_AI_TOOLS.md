@@ -2231,3 +2231,98 @@ The takeover is the part
 I'd **steal**.
 
 **CTA:** "Follow for AI tools that actually run your day. Comment DUET and I'll show you how I'd set up the morning brief."
+
+---
+
+## SCRIPT: "ChatGPT Can Finally Watch Video" (GPT-6.3 Astra)
+**Structure:** Then vs Now | **Hook:** This Changed Everything (Sabrina Pattern 8) | **Length:** 60-70 sec
+**Status:** NOT YET FILMED
+
+**HOOK OPTIONS (first 2 seconds):**
+1. (Recommended, Twist) "ChatGPT can finally **watch** video. Not screenshots. The **actual** video."
+2. (Story) "An AI just edited a video, **watched** it back, and fixed its own **mistakes**."
+3. (Curiosity) "OpenAI's new model can tell if you're being **sarcastic**. From your **voice**."
+
+**HOOK:**
+- AUDIO: "ChatGPT can finally **watch** video. Not screenshots. The **actual** video."
+- TEXT ON SCREEN: "$5.11 → $0.26 to analyze a video"
+- COVER TITLE: "AI Can Watch Now"
+- VISUAL: Hold up your phone playing one of your own videos, then point at the screen on "actual."
+
+**CAPTION:**
+I edit videos every week. Every AI tool I've tried could read my script but couldn't actually watch my cut. OpenAI just changed that, and early testers are already letting it edit, watch, and re-edit on its own. Claude still can't do this one.
+
+#chatgpt #openai #gpt6 #ai #videoediting #contentcreator #aitools #creatortools
+
+**SCRIPT:**
+
+ChatGPT can finally **watch** video.
+
+Not screenshots.
+
+The **actual** video.
+
+It's called GPT-6.3 **Astra**,
+and it dropped today.
+
+**Before**,
+when you gave ChatGPT a video,
+it pulled a few **still frames**,
+transcribed the **audio**,
+and guessed what happened **between** them.
+
+**Now**,
+it takes in **motion** and **sound**
+together,
+over **time**.
+
+So it can tell
+if a sound effect lands on the **beat**.
+If someone's tone is **sarcastic**
+or serious.
+If what's on screen
+matches what's being **said**.
+
+In OpenAI's demo,
+it tracked a tennis ball
+just from the **sound** of the racket
+and how the ball **moved**.
+
+And it got **cheap**.
+
+OpenAI says one video task
+went from about **$5**
+to **26 cents**.
+
+Here's where it gets **wild**.
+
+Early testers are running it
+in a **loop**.
+
+It edits a video.
+**Renders** it.
+**Watches** it.
+And edits again.
+
+Catching pacing and sound problems
+on its **own**.
+
+Same idea for apps.
+It records itself **using** your site,
+then watches the recording
+to find what's **broken**.
+
+Claude can't watch video **natively** yet.
+Google's Gemini can.
+
+And on one independent ranking,
+it's **second**,
+right behind Claude Fable,
+at about a **quarter** of the cost per task.
+
+I edit videos every **week**.
+
+This is the first AI
+that could actually watch my **cut**.
+
+**CTA:** "Follow for AI tools built for creators. Comment WATCH and I'll test it on one of my own edits."
