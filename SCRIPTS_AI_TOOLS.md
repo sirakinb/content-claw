@@ -2329,98 +2329,102 @@ that could actually watch my **cut**.
 
 ---
 
-## SCRIPT: "Google Showed Me How Often AI Recommends Me" (Search Console Generative AI report)
-**Structure:** I Tried It | **Hook:** Hard Number + Story (Sabrina Patterns 1 and 4) | **Length:** 55-65 sec
+## SCRIPT: "Google Will Now Show You If Its AI Sent Anyone Back" (Search Console AI launches)
+**Structure:** Numbered List (with a claim vs receipt beat) | **Hook:** Secret / Insider (Sabrina Pattern 5) | **Length:** 55-65 sec
 **Status:** NOT YET FILMED
 
 **HOOK OPTIONS (first 2 seconds):**
-1. (Recommended, Hard number + story) "Google's AI showed my videos **6,000** times last month. **60** people clicked."
-2. (Myth killer, Pattern 2) "AI search is sending you **fewer** clicks. Google just proved it."
-3. (Secret, Pattern 5) "There's a new report in Google Search Console, and most business owners have **never** opened it."
+1. (Recommended, Insider) "Google's AI has been answering people with **your** content. Now it'll show you who **clicked**."
+2. (Claim, Pattern 2) "Google says half of websites get **more** clicks from its AI answers. Check yours **before** you believe it."
+3. (Urgency, Pattern 3) "If you run a website, Google just added **four** things you need to look at."
 
 **HOOK:**
-- AUDIO: "Google's AI showed my videos **6,000** times last month. **60** people clicked."
-- TEXT ON SCREEN: "6,050 impressions. 60 clicks. 1%."
-- COVER TITLE: "AI Isn't Sending Clicks"
-- VISUAL: Screen recording of your Search Console Generative AI report, zooming into the 60 and the 6.05K.
+- AUDIO: "Google's AI has been answering people with **your** content. Now it'll show you who **clicked**."
+- TEXT ON SCREEN: "Google opened the AI black box"
+- COVER TITLE: "Google Showed the Receipts"
+- VISUAL: Search something on Google with an AI Overview, point at the cited links, then turn to the camera on "clicked."
 
 **CAPTION:**
-For two years nobody could tell if showing up in Google's AI answers actually sent anyone to your site. As of this month, Google shows you. My first look was humbling, and it changes what "ranking" means.
+For two years, showing up in Google's AI answers was a guessing game. This month Google started handing website owners real numbers, and its headline stat is the one I'd double check. Not just for SEO people. If you have a business website, look at this.
 
-#seo #googlesearchconsole #aioverviews #googleai #aeo #contentcreator #smallbusiness #marketing
+#google #seo #aioverviews #googleai #searchconsole #marketing #smallbusiness #aeo
 
 **SCRIPT:**
 
-Google's AI showed my videos
-**6,000** times last month.
+Google's AI has been answering people
+with **your** content.
 
-**60** people clicked.
+Now it'll show you
+who **clicked**.
 
-That's from a new report
-inside Google Search **Console**.
+Google just rolled out
+**four** changes
+for anyone with a **website**.
 
-It's called **Generative AI**,
-and it shows how often you appear
-in Google's **AI Overviews**
-and **AI Mode**.
+**One.**
+AI clicks.
 
-As of this month,
-it finally shows **clicks** too.
+Search Console now shows
+how often you appear
+in **AI Overviews** and **AI Mode**,
+and how many people actually **click** through.
+Going back to **May**.
 
-Before this,
-AI answers were a **black box**.
+**Two.**
+Query **groups**.
 
-You could show up in one
-and never know
-if it sent you **anyone**.
+Not every search people typed,
+but the **themes**
+of what they're asking.
+Still in **beta**.
 
-So here's mine.
+**Three.**
+Your **socials** in one place.
 
-Twenty-eight days.
-About **six thousand** impressions.
-**Sixty** clicks.
-**One** percent click-through.
+Google is adding a way
+to group your **video** and **social** channels
+alongside your **website**.
 
-My top video was
-the **TradingView** MCP breakdown.
+**Four.**
+**Favorites**.
 
-That one percent
-is the whole **story**.
+Google is merging
+"Preferred Sources" and "Follows"
+into one feature,
+so people can pick **your** site
+to see more of
+in AI answers and **Discover**.
 
-People read the AI's answer
-and don't **click**.
+And then Google made a **claim**.
 
-One small early study
-found AI answers getting
-about **2.7** percent click-through,
-versus **7.1** on regular search.
+Among sites that show up
+in AI answers every day,
+it says **half**
+get a **higher** click-through rate
+from AI
+than from regular **search**.
 
-So the game is **changing**.
+That's **Google's** number.
 
-Ranking used to mean
-being the top **link**.
+One small independent look
+found the **opposite**.
+About **2.7** percent from AI,
+versus **7.1** from search.
 
-Now it means
-being the **source**
-the AI pulls its answer from.
+So which is it?
 
-It's not perfect.
-AI Overviews and AI Mode
-are lumped **together**.
+Now you don't have to **guess**.
 
-And there's no **queries** tab.
-You can see **what** got shown,
-not what people **asked**.
-
-But it's the first real **scoreboard**
-for AI search.
-
-Go to Search Console.
+Search Console.
 Performance.
-Search results.
 **Generative AI**.
 
-Then make more of whatever
-the AI already **likes**.
+SEO used to be about
+ranking **first**.
 
-**CTA:** "Follow for AI and marketing from someone sharing real numbers. Comment SCORE and drop your CTR, I'll tell you how it compares."
+Now it's about being the source
+the AI **quotes**,
+and finally,
+you can see the **score**.
+
+**CTA:** "Follow for what Google's AI changes mean for your business. Comment SCORE and I'll show you where to find yours."
