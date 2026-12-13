@@ -2326,3 +2326,101 @@ This is the first AI
 that could actually watch my **cut**.
 
 **CTA:** "Follow for AI tools built for creators. Comment WATCH and I'll test it on one of my own edits."
+
+---
+
+## SCRIPT: "Google Showed Me How Often AI Recommends Me" (Search Console Generative AI report)
+**Structure:** I Tried It | **Hook:** Hard Number + Story (Sabrina Patterns 1 and 4) | **Length:** 55-65 sec
+**Status:** NOT YET FILMED
+
+**HOOK OPTIONS (first 2 seconds):**
+1. (Recommended, Hard number + story) "Google's AI showed my videos **6,000** times last month. **60** people clicked."
+2. (Myth killer, Pattern 2) "AI search is sending you **fewer** clicks. Google just proved it."
+3. (Secret, Pattern 5) "There's a new report in Google Search Console, and most business owners have **never** opened it."
+
+**HOOK:**
+- AUDIO: "Google's AI showed my videos **6,000** times last month. **60** people clicked."
+- TEXT ON SCREEN: "6,050 impressions. 60 clicks. 1%."
+- COVER TITLE: "AI Isn't Sending Clicks"
+- VISUAL: Screen recording of your Search Console Generative AI report, zooming into the 60 and the 6.05K.
+
+**CAPTION:**
+For two years nobody could tell if showing up in Google's AI answers actually sent anyone to your site. As of this month, Google shows you. My first look was humbling, and it changes what "ranking" means.
+
+#seo #googlesearchconsole #aioverviews #googleai #aeo #contentcreator #smallbusiness #marketing
+
+**SCRIPT:**
+
+Google's AI showed my videos
+**6,000** times last month.
+
+**60** people clicked.
+
+That's from a new report
+inside Google Search **Console**.
+
+It's called **Generative AI**,
+and it shows how often you appear
+in Google's **AI Overviews**
+and **AI Mode**.
+
+As of this month,
+it finally shows **clicks** too.
+
+Before this,
+AI answers were a **black box**.
+
+You could show up in one
+and never know
+if it sent you **anyone**.
+
+So here's mine.
+
+Twenty-eight days.
+About **six thousand** impressions.
+**Sixty** clicks.
+**One** percent click-through.
+
+My top video was
+the **TradingView** MCP breakdown.
+
+That one percent
+is the whole **story**.
+
+People read the AI's answer
+and don't **click**.
+
+One small early study
+found AI answers getting
+about **2.7** percent click-through,
+versus **7.1** on regular search.
+
+So the game is **changing**.
+
+Ranking used to mean
+being the top **link**.
+
+Now it means
+being the **source**
+the AI pulls its answer from.
+
+It's not perfect.
+AI Overviews and AI Mode
+are lumped **together**.
+
+And there's no **queries** tab.
+You can see **what** got shown,
+not what people **asked**.
+
+But it's the first real **scoreboard**
+for AI search.
+
+Go to Search Console.
+Performance.
+Search results.
+**Generative AI**.
+
+Then make more of whatever
+the AI already **likes**.
+
+**CTA:** "Follow for AI and marketing from someone sharing real numbers. Comment SCORE and drop your CTR, I'll tell you how it compares."
