@@ -2530,12 +2530,12 @@ picks up the bill.
 **Status:** NOT YET FILMED
 
 **HOOK OPTIONS (first 2 seconds):**
-1. (Recommended, Hard number contrast) "These computer tasks take a human **1.6 hours**. OpenAI's new AI does them in **2 minutes**."
+1. (Recommended, Hard number contrast) "In OpenAI's test of real desktop work, humans averaged **1.6 hours** per task. Skydive took **2 minutes**."
 2. (This changed everything, Pattern 8) "OpenAI just made an AI that uses your computer **faster** than you can."
 3. (Stop doing this, Pattern 6) "Stop **clicking**. OpenAI's new AI runs your Mac while you **talk**."
 
 **HOOK:**
-- AUDIO: "These computer tasks take a human **1.6 hours**. OpenAI's new AI does them in **2 minutes**."
+- AUDIO: "In OpenAI's test of real desktop work, humans averaged **1.6 hours** per task. Skydive took **2 minutes**."
 - TEXT ON SCREEN: "you talk. it uses your computer."
 - COVER TITLE: "Hands Off the Keyboard"
 - VISUAL: Lean back from your desk with your hands behind your head while your screen moves on its own.
@@ -2547,11 +2547,13 @@ Every few months the way we use AI changes shape. Chat, then the terminal, then 
 
 **SCRIPT:**
 
-These computer tasks
-take a human **1.6 hours**.
+In OpenAI's test
+of real desktop **work**,
+humans averaged **1.6 hours**
+per task.
 
-OpenAI's new AI
-does them in **2 minutes**.
+Its new AI
+took **2 minutes**.
 
 It's called **Skydive**.
 
