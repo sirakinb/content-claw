@@ -2525,104 +2525,84 @@ picks up the bill.
 
 ---
 
-## SCRIPT: "OpenAI's New AI Uses Your Computer Faster Than You" (Skydive)
-**Structure:** Claim vs Receipt | **Hook:** Hard Number + Contrast (Sabrina Pattern 1) | **Length:** 60-70 sec
+## SCRIPT: "OpenAI's New AI Uses Your Computer For You" (Skydive, v2 clear and simple)
+**Structure:** Yap Framework | **Hook:** This Changed Everything (Sabrina Pattern 8) | **Length:** 45-55 sec
 **Status:** NOT YET FILMED
 
 **HOOK OPTIONS (first 2 seconds):**
-1. (Recommended, Hard number contrast) "In OpenAI's test of real desktop work, humans averaged **1.6 hours** per task. Skydive took **2 minutes**."
-2. (This changed everything, Pattern 8) "OpenAI just made an AI that uses your computer **faster** than you can."
-3. (Stop doing this, Pattern 6) "Stop **clicking**. OpenAI's new AI runs your Mac while you **talk**."
+1. (Recommended) "OpenAI just made an AI that uses your computer **for** you. Faster than you **can**."
+2. "You talk. Your computer does the **work**. That's OpenAI's new AI."
+3. "OpenAI just made the keyboard **optional**."
 
 **HOOK:**
-- AUDIO: "In OpenAI's test of real desktop work, humans averaged **1.6 hours** per task. Skydive took **2 minutes**."
-- TEXT ON SCREEN: "you talk. it uses your computer."
+- AUDIO: "OpenAI just made an AI that uses your computer **for** you. Faster than you **can**."
+- TEXT ON SCREEN: "you talk. it does the clicking."
 - COVER TITLE: "Hands Off the Keyboard"
-- VISUAL: Lean back from your desk with your hands behind your head while your screen moves on its own.
+- VISUAL: Lean back from your desk, hands behind your head, while the screen moves on its own.
 
 **CAPTION:**
-Every few months the way we use AI changes shape. Chat, then the terminal, then agents in the background. This one sits on your actual computer and moves faster than your hands. The part nobody's posting is what it costs to leave it on.
+We went from typing to AI, to AI working in the background, to this: an AI that sits on your computer and drives it while you talk. Would you let it take over your mouse?
 
 #openai #chatgpt #skydive #aiagents #productivity #mac #aitools #futureofwork
 
 **SCRIPT:**
 
-In OpenAI's test
-of real desktop **work**,
-humans averaged **1.6 hours**
-per task.
+OpenAI just made an AI
+that uses your computer
+**for** you.
 
-Its new AI
-took **2 minutes**.
+Faster than you **can**.
 
 It's called **Skydive**.
 
-You talk,
-and it uses your **Mac**.
-Clicking, typing,
-moving between **apps**,
-often starting before you've finished
-**explaining**.
+You just **talk** to it.
 
-So let's check the **claims**.
+"Fill in this **spreadsheet**."
+"Answer these **emails**."
+"Edit this **photo**."
 
-**Claim:**
-it's way faster than
-ChatGPT's old computer **use**.
+And you watch it
+click, type, and move
+through your apps
+on its **own**.
 
-**Receipt:**
-on OpenAI's benchmark tasks,
-about **2 minutes**
-instead of **11**,
-with similar **accuracy**.
+Three things make it **different**.
 
-The old way
-took a **screenshot**,
-thought about it,
-clicked,
-and took another **screenshot**.
+It's **fast**.
+OpenAI says it finishes tasks
+about **five times** faster
+than ChatGPT could before.
 
-Skydive watches a **live video**
-of your screen
-and hears your **voice** directly.
+It's **live**.
+It watches your screen in real time,
+so you can redirect it
+**mid-task**.
 
-**Claim:**
-you don't need to know
-the **software**.
-
-**Receipt:**
-it can **draw** on your screen.
-Ask how to do something in Photoshop,
+And it can **teach** you.
+Ask how to do something,
 and it **circles** where to click.
 
-**Claim:**
-it's safe to let it **drive**.
+You're still in **control**.
+Move your mouse,
+and you take **over**.
 
-**Receipt:**
-move your mouse
-and you take over **instantly**.
-It pauses before sending a **message**
-or deleting **files**.
+The downside?
+It's **expensive** to run.
 
-Now the receipt
-nobody's **posting**.
-
-It burns your usage
+It uses your plan's limits
 even while it's just **listening**.
+On the $100 plan,
+that's about **five hours** a week.
 
-On the $100 Pro plan,
-that's about **5 hours** a **week**.
+Right now it's **Mac** only,
+for ChatGPT Pro
+and Business Premium.
 
-Right now
-it's **Mac** only,
-for Pro and Business Premium,
-and not in Europe or the UK **yet**.
+But here's the shift.
 
-The team at **Every**
-said using it feels like driving a **Tesla**.
+You're not **using** your computer
+anymore.
 
-You pick the **destination**.
+You're **directing** it.
 
-It does the **driving**.
-
-**CTA:** "Follow for the AI tools changing how we work. Comment SKYDIVE and tell me the first task you'd hand it."
+**CTA:** "Follow for the AI tools changing how we work. Comment SKYDIVE with the first task you'd hand it."
