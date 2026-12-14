@@ -2428,3 +2428,97 @@ and finally,
 you can see the **score**.
 
 **CTA:** "Follow for what Google's AI changes mean for your business. Comment SCORE and I'll show you where to find yours."
+
+---
+
+## SCRIPT: "South Korea Is Giving Everyone a Free AI Agent" (AI for All)
+**Structure:** Contrarian Take | **Hook:** Hard Number + Twist (Sabrina Patterns 1 and 8) | **Length:** 55-65 sec
+**Status:** NOT YET FILMED
+
+**HOOK OPTIONS (first 2 seconds):**
+1. (Recommended, Number + twist) "Starting tomorrow, all **52 million** people in South Korea get a **free** AI agent. Even if they don't own a smartphone."
+2. (Contrarian, Pattern 2) "South Korea isn't giving its people free AI. It's **defending** itself."
+3. (Comparison) "You pay a subscription for AI. In South Korea, starting tomorrow, the **government** pays."
+
+**HOOK:**
+- AUDIO: "Starting tomorrow, all **52 million** people in South Korea get a **free** AI agent. Even if they don't own a smartphone."
+- TEXT ON SCREEN: "a free AI agent for an entire country"
+- COVER TITLE: "Free AI for Everyone"
+- VISUAL: Hold up an old flip phone (or mime one) on "don't own a smartphone."
+
+**CAPTION:**
+Everyone's calling this a gift. Read Korea's own budget documents and it looks more like a defense strategy. Would you use an AI agent your government gives you? Tell me yes or no.
+
+#southkorea #ai #aiagents #chatgpt #tech #kakao #future #worldnews
+
+**SCRIPT:**
+
+Starting tomorrow,
+all **52 million** people in South Korea
+get a **free** AI agent.
+
+Even if they don't own
+a **smartphone**.
+
+They can **call** it.
+**Text** it.
+Use it inside **KakaoTalk**.
+Even on their **TV**.
+
+It's called **AI for All**.
+
+Built by SK Telecom, KT and **Kakao**,
+with **51** companies involved.
+
+And it doesn't just **chat**.
+
+It books **train** tickets.
+Issues government **certificates**.
+Reserves public **facilities**.
+Checks if you qualify for **benefits**.
+
+Everyone's calling this a **gift**.
+
+I think it's a **defense** move.
+
+Korea's own budget plan warns
+that relying fully on **foreign** AI
+with personal and public **data**
+puts the country's security at **risk**.
+
+So instead of 52 million people
+handing their data
+to an **American** chatbot,
+the government hands them
+a **Korean** one.
+
+With support planned
+through **2030**.
+
+Is it as **good**?
+
+The companies say
+it's close to **90 percent**
+of paid foreign AI.
+
+Independent tests
+scored it a lot **lower**.
+
+And one startup's agent
+was reportedly **blocked**
+from the national railway's booking system,
+while the government-backed ones
+got **in**.
+
+So it's not **perfect**.
+
+But here,
+you pay a **subscription**
+for your AI.
+
+In South Korea,
+starting tomorrow,
+the **government**
+picks up the bill.
+
+**CTA:** "Would you use an AI agent your government gives you? Comment yes or no. Follow for the AI stories that change how the world works."
