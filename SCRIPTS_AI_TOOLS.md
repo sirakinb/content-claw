@@ -2522,3 +2522,105 @@ the **government**
 picks up the bill.
 
 **CTA:** "Would you use an AI agent your government gives you? Comment yes or no. Follow for the AI stories that change how the world works."
+
+---
+
+## SCRIPT: "OpenAI's New AI Uses Your Computer Faster Than You" (Skydive)
+**Structure:** Claim vs Receipt | **Hook:** Hard Number + Contrast (Sabrina Pattern 1) | **Length:** 60-70 sec
+**Status:** NOT YET FILMED
+
+**HOOK OPTIONS (first 2 seconds):**
+1. (Recommended, Hard number contrast) "These computer tasks take a human **1.6 hours**. OpenAI's new AI does them in **2 minutes**."
+2. (This changed everything, Pattern 8) "OpenAI just made an AI that uses your computer **faster** than you can."
+3. (Stop doing this, Pattern 6) "Stop **clicking**. OpenAI's new AI runs your Mac while you **talk**."
+
+**HOOK:**
+- AUDIO: "These computer tasks take a human **1.6 hours**. OpenAI's new AI does them in **2 minutes**."
+- TEXT ON SCREEN: "you talk. it uses your computer."
+- COVER TITLE: "Hands Off the Keyboard"
+- VISUAL: Lean back from your desk with your hands behind your head while your screen moves on its own.
+
+**CAPTION:**
+Every few months the way we use AI changes shape. Chat, then the terminal, then agents in the background. This one sits on your actual computer and moves faster than your hands. The part nobody's posting is what it costs to leave it on.
+
+#openai #chatgpt #skydive #aiagents #productivity #mac #aitools #futureofwork
+
+**SCRIPT:**
+
+These computer tasks
+take a human **1.6 hours**.
+
+OpenAI's new AI
+does them in **2 minutes**.
+
+It's called **Skydive**.
+
+You talk,
+and it uses your **Mac**.
+Clicking, typing,
+moving between **apps**,
+often starting before you've finished
+**explaining**.
+
+So let's check the **claims**.
+
+**Claim:**
+it's way faster than
+ChatGPT's old computer **use**.
+
+**Receipt:**
+on OpenAI's benchmark tasks,
+about **2 minutes**
+instead of **11**,
+with similar **accuracy**.
+
+The old way
+took a **screenshot**,
+thought about it,
+clicked,
+and took another **screenshot**.
+
+Skydive watches a **live video**
+of your screen
+and hears your **voice** directly.
+
+**Claim:**
+you don't need to know
+the **software**.
+
+**Receipt:**
+it can **draw** on your screen.
+Ask how to do something in Photoshop,
+and it **circles** where to click.
+
+**Claim:**
+it's safe to let it **drive**.
+
+**Receipt:**
+move your mouse
+and you take over **instantly**.
+It pauses before sending a **message**
+or deleting **files**.
+
+Now the receipt
+nobody's **posting**.
+
+It burns your usage
+even while it's just **listening**.
+
+On the $100 Pro plan,
+that's about **5 hours** a **week**.
+
+Right now
+it's **Mac** only,
+for Pro and Business Premium,
+and not in Europe or the UK **yet**.
+
+The team at **Every**
+said using it feels like driving a **Tesla**.
+
+You pick the **destination**.
+
+It does the **driving**.
+
+**CTA:** "Follow for the AI tools changing how we work. Comment SKYDIVE and tell me the first task you'd hand it."
