@@ -2606,3 +2606,91 @@ anymore.
 You're **directing** it.
 
 **CTA:** "Follow for the AI tools changing how we work. Comment SKYDIVE with the first task you'd hand it."
+
+---
+
+## SCRIPT: "Claude's Best Model Is No Longer Its Most Expensive" (Opus 5.6)
+**Structure:** Then vs Now | **Hook:** Myth Killer / Twist (Sabrina Patterns 2 and 8) | **Length:** 55-65 sec
+**Status:** NOT YET FILMED
+
+**HOOK OPTIONS (first 2 seconds):**
+1. (Recommended, Twist) "Claude's best model is no longer its most **expensive** one."
+2. (Hard number) "AI business workflows went from **27 percent** to **63** in one update."
+3. (Story/credibility) "I've been paying extra for Claude's top model. I might be **done**."
+
+**HOOK:**
+- AUDIO: "Claude's best model is no longer its most **expensive** one."
+- TEXT ON SCREEN: "half the price. higher scores."
+- COVER TITLE: "Opus Beat Fable"
+- VISUAL: Hold up the benchmark chart on your phone, tap the blue bars on "best model."
+
+**CAPTION:**
+For months the rule was simple: Opus for everyday work, Fable when it really mattered and you were willing to pay double. Opus 5.6 just broke that rule. The chart's in the video. Not every score went up, and I'll tell you which ones.
+
+#claude #anthropic #opus #claudecode #ai #aitools #buildwithai #automation
+
+**SCRIPT:**
+
+Claude's best model
+is no longer its most **expensive** one.
+
+Anthropic just dropped
+Claude **Opus 5.6**.
+
+**Then.**
+
+The rule was **simple**.
+
+Opus for everyday **work**.
+**Fable** for the hard stuff,
+at **double** the price.
+
+I was running Opus
+for about **85 percent** of my work,
+and Fable for the **rest**.
+
+**Now.**
+
+On Anthropic's own benchmark table,
+Opus 5.6 beats **Fable**
+on every single **test**.
+
+Coding.
+Science.
+Healthcare.
+Legal **work**.
+
+And it costs the same as the **old** Opus.
+Half of **Fable**.
+
+The jump that got me
+is business **workflows**.
+
+The last Opus scored **27 percent**.
+Fable, **45**.
+Opus 5.6?
+**63**.
+
+That's the test closest
+to automating real **business** work.
+
+The independent intelligence ranking
+agrees, too.
+Opus 5.6 is **first**.
+
+But it didn't win
+**everything**.
+
+One independent tester
+has it **behind** the old Opus
+on tax **work**.
+
+So test it on **your** stuff
+before you **switch**.
+
+My 85, 15 **split**?
+
+It might just be
+**100** percent Opus **now**.
+
+**CTA:** "Follow for AI news from someone who actually builds with this stuff. Comment OPUS and I'll send you the full chart."
